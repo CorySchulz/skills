@@ -139,3 +139,11 @@ dist
 
 # Symlinked skills (managed outside this repo)
 /shadcn
+
+# Skills installed and updated by their own tooling (npx constellation / puzzle)
+/constellation
+/puzzle
+/working
+
+# Claude Code synced skills cache (managed by Claude Code)
+/synced

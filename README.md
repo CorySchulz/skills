@@ -52,6 +52,12 @@ Structured, three-layer code review that actually finds real issues. (Formerly n
 
 **Trigger:** Ask for a "code review", say "review this code", "check for bugs", or ask for architectural feedback
 
+### code-cleanup
+
+The quality-focused counterpart to deep-review. Where deep-review hunts bugs and produces a report, code-cleanup makes the code smaller, plainer and easier to change without changing what it does, and produces behavior-preserving commits. Every cleanup is a subtraction: dead code, duplication, reinvented helpers, derivable state, pass-through layers, work done twice, special cases at the wrong altitude, abstractions that never paid off, stale comments, tangled control flow. One narrow exception for readability (a helper that replaces a comment). Architecture and pattern findings that move a boundary go to a "needs a decision" list instead of into commits. Each change is verified for equivalence by a separate Opus agent before it is applied. Bugs, security and performance issues are noted for deep-review, never fixed in a cleanup commit. Covers everything the built-in `/simplify` looks for, at feature scope and with proof.
+
+**Trigger:** Ask to "clean up the code", "simplify this", "remove dead code", "reduce duplication", "make this more maintainable", or for a review of the architecture and patterns. Add "report only" to get the plan without commits.
+
 ### web-components
 
 Standards and conventions for building Magic Spells web components. Covers class structure (`queryDOM()`, `attachListeners()`, handler patterns), naming conventions, CSS patterns (custom properties, tag-name selectors, attribute selectors for state — no SCSS, no BEM), event naming (`component-name:event` namespace), light DOM communication, the element hierarchy pattern (root, trigger, panel, option, divider, label), accessibility requirements (WAI-ARIA, keyboard nav), and form integration.
