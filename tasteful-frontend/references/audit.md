@@ -13,13 +13,15 @@ report format when the user asks for an audit or critique of an existing surface
    save it.
 3. **Memory.** If a visitor left after one viewport, what would they describe an hour later? If
    the honest answer is a mood ("clean", "dark", "editorial") rather than a thing, the concept
-   has not committed. If the answer is your signature element, good.
+   has not committed. If the answer is your signature element, good. On Operate, Shop, and Read
+   surfaces the right answer is the task, the product, or the text, not the interface.
 4. **Skeleton.** Strip the copy out. Does the structure still say what this is and why it
    matters, through hierarchy and the system's devices alone? If it only works once the words
    return, the boldness is in the font size, not the design.
-5. **Remove one accessory.** Before leaving the house, look in the mirror and take one thing
-   off. Find the decoration that is not earning its place and cut it. Then check that the
-   signature element still reads louder than everything else.
+5. **Subtract.** Count what is on screen: hues outside photography and data, text tones, muted
+   lines, badges, icons, borders, things that move. Take each away in turn. If the visitor loses
+   nothing, leave it out. Delete; do not fade. Stop when the next removal would cost them
+   something, then check that the signature element still reads louder than everything else.
 
 Score the six axes honestly, one to five: Philosophy (a position, not just a layout),
 Hierarchy (primary, secondary, tertiary readable in two seconds), Execution (rules, contrast,

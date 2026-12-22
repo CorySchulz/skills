@@ -55,6 +55,34 @@ subject.
 Severity: **critical** ships as generated; **major** reads as generated; **minor** reads as
 unproofed. Two majors in one view equal a critical.
 
+### Noise
+
+The most common failure in current output. The fix is almost always to delete, not to fade.
+
+- **Side border** (critical, always). A bar down the edge of a card, row, callout, quote, alert,
+  or selected nav item, at any width, in any color, by any method. *Fix:* remove it. Carry status
+  with a dot and a word, and selection with a surface change or weight. A full-height hairline
+  between two columns is a divider, not a side border.
+- **Muted filler text**: a caption under every heading, a subtitle restating the title, helper
+  lines that narrate the interface, metadata nobody acts on (major). *Fix:* delete it, and set
+  what survives in ink at a readable size.
+- **Tinted status pill, row, or card** (major). *Fix:* a neutral pill, a small colored dot, a
+  word.
+- **Status on everything**: every row carries a green "Active" (major). *Fix:* mark only the
+  exceptions.
+- **A color per category**: rainbow tags, tinted icon tiles, a different hue per card (major).
+  *Fix:* neutral; the word already tells them apart.
+- **Stacked containment**: border, shadow, and tint on one box, or dividers between things that
+  space already separates (major). *Fix:* one device, space first.
+- **Several filled buttons in one view** (major). *Fix:* one primary; the rest are plain text or
+  sit in a menu.
+- **Set dressing**: version strings, coordinates, "EST. 2024", corner crosshairs, dot grids,
+  pulsing "live" dots (major). *Fix:* cut it.
+- **Padding**: stat strips, tips, badges, and sections the brief never asked for (major). *Fix:*
+  cut it and keep the space.
+- **Icons beside labels that are already clear** (minor). *Fix:* keep an icon only where it
+  replaces a label or speeds up scanning.
+
 ### Structure
 
 - **The template silhouette** (critical). Hero, three cards, band, CTA, four-column footer.
@@ -88,12 +116,10 @@ unproofed. Two majors in one view equal a critical.
 - **Purple-to-blue, cyan-to-magenta, orange-to-pink gradients** anywhere, especially as text
   fill (critical). *Fix:* one anchor hue; solid ink for headlines; emphasis by weight or size.
 - **Aurora mesh, floating orbs, blurred colored circles** behind a hero (critical).
-  *Fix:* cut them, or replace with one material the world actually has (paper, film grain,
-  a real photograph, a drawn texture, a shader that responds to input).
+  *Fix:* cut them. A plain background is finished. Use a photograph or a drawing only when it
+  shows the subject.
 - **Glass panels as decoration** (major). *Fix:* glass only as a specific depth effect over
   real content that needs to show through.
-- **Side-stripe card**, a colored border-left thicker than 1 pixel (major). *Fix:* hairline all
-  around, no border, or a small accent mark beside the heading.
 - **Hard offset block shadow** outside a world that is actually neobrutalist (major). *Fix:*
   a shadow with offset and soft blur, or lightness-based elevation on dark.
 - **Colored glow shadow** on a dark card (major). *Fix:* elevation by lightness, about 3

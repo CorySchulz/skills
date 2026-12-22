@@ -42,9 +42,9 @@ $deep-review
 
 ### tasteful-frontend
 
-The design skill. Combines the best of Anthropic's frontend-design, Impeccable, and Hallmark into one focused, portable skill with no scripts or ceremony. Maps the "AI slop" tells by era (including the 2024–26 anti-slop defaults that became the new slop), forces a decision instead of a default (derive a world from the subject, commit to a thesis, signature, and first viewport), enforces structural variety with the silhouette test, gives real permission for modern motion (View Transitions, scroll-driven animation, `@starting-style`, micro-interactions) with the discipline to keep it tasteful, and ships a mechanical craft floor, a type and color guide with the "spent" font list, a copy guide, and an audit format.
+The design skill. Combines the best of Anthropic's frontend-design, Impeccable, and Hallmark into one focused, portable skill with no scripts or ceremony. Maps the "AI slop" tells by era (including the 2024–26 anti-slop defaults that became the new slop), forces a decision instead of a default (derive a world from the subject, commit to a thesis, signature, and first viewport), enforces structural variety with the silhouette test, keeps designs clean by default (color only for selected and active states, no filler text, no side borders, nothing decorative), allows motion only when it has a job, and ships a mechanical craft floor, a type and color guide with the "spent" font list, a copy guide, and an audit format.
 
-**Trigger:** Any front-end visual work — building or redesigning pages, screens, or components; type, color, layout, motion, or UX copy; "make it look good", "this looks like a template", "add some animation", "polish this", or `/tasteful-frontend audit <target>`
+**Trigger:** Any front-end visual work — building or redesigning pages, screens, or components; type, color, layout, motion, or UX copy; "make it look good", "this looks like a template", "this is too busy", "add some animation", "polish this", or `/tasteful-frontend audit <target>`
 
 ### deep-review
 

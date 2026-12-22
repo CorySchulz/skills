@@ -16,7 +16,8 @@ layout reads as considered. Bring the same intention to a label that you bring t
   state that says "Published". Pick "Delete" or "Remove", "Sign in" or "Log in", and keep it.
 - Each element does one job. A label labels, an example demonstrates, helper text answers the
   question the control raises. Nothing quietly does double duty.
-- Say it once. If the heading explains the state, the intro adds new information or disappears.
+- Say it once. If the heading explains the state, stop there: no subtitle, intro, or caption that
+  restates it, and no line that explains how to use a control that is already clear.
 
 ## Headlines and marketing copy
 
@@ -94,8 +95,9 @@ system cannot keep.
 
 ## Empty, loading, success
 
-- Empty: one line naming what is empty, one line on why it matters, one button for the next
-  action. Distinguish first use, no results, filtered out, and no permission.
+- Empty: one line naming what is empty and one button for the next action. Add a line on why it
+  matters only when that is not obvious. Distinguish first use, no results, filtered out, and
+  no permission.
 - Loading: short waits get a spinner with no text; over two seconds add "Loading…"; over ten
   add honest progress and a label that names the real operation. Never invent progress.
 - Success: routine success is brief or silent. Mention the next consequence only when it

@@ -1,1 +1,1 @@
-Used in ~/.claude/skills to give claude code design taste: modern, expressive front-end work that does not look generated.
+Used in ~/.claude/skills to give claude code design taste: clean, modern front-end work that does not look generated.

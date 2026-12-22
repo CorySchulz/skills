@@ -5,8 +5,9 @@ description: >
   page, app screen, component, dashboard, docs page, portfolio, email, or theme section; choosing
   type, color, layout, spacing, motion, micro-interactions, or UX copy; reviewing a UI that looks
   generic, dated, or "AI-generated"; making a bland interface bolder or a loud one quieter. Also
-  triggers on "make it look good", "make it feel modern", "this looks like a template", "add some
-  animation", "polish this", or "design pass". Not for backend or non-visual work.
+  triggers on "make it look good", "make it feel modern", "this looks like a template", "this is
+  too busy", "add some animation", "polish this", or "design pass". Not for backend or non-visual
+  work.
 ---
 
 # Tasteful Frontend
@@ -40,13 +41,49 @@ The test: if someone could guess your direction from the category alone, or from
 plus what you avoided, you have not designed yet. Read `references/tells.md` when you want the
 full map by era, with fixes.
 
+## Clean by default
+
+The most common failure now is noise: a caption under every heading, a tint on every status, an
+icon on every row, a badge, a divider, something moving. Each one looks like care on its own.
+Together they bury the content. Start from the content and the controls, set them well, and add
+only what the visitor would miss.
+
+- **Cut text before you mute it.** No subtitle that restates the title, no helper line that
+  narrates the interface, no metadata nobody acts on. If a line matters, set it in ink at a
+  readable size. If it does not, delete it. Muted text is for what the reader needs second, not
+  for what you could not justify.
+- **Color marks what is selected or active.** The interface is neutrals plus one accent, and the
+  accent goes there first. A solid ink button is often enough for the primary action. Hierarchy
+  comes from size, weight, and space. No color per category, no tinted icon tiles, no tinted
+  cards. Photography and data carry their own color.
+- **Status is a neutral pill with a small colored dot and a word.** Never tint the whole pill,
+  row, or card. Mark the exception, not the norm: when nearly every row is active, say nothing
+  on those and mark the ones that are not.
+- **Never a side border.** No bar down the edge of a card, row, callout, quote, alert, or
+  selected nav item, at any width, in any color, by any method (`border-l`, `border-s`, a
+  pseudo-element, an inset shadow). No brief or world earns it.
+- **One device per job.** Separate with space first, then a hairline, then a change of surface,
+  and stop at the first that works. Emphasize with size or weight or color, not all three.
+- **One primary action per view.** The rest are plain text or sit in a menu.
+- **Build what was asked.** No extra stat strips, tips, badges, or sections to fill room. Empty
+  space is not a gap.
+
+Clean is not bare and it is not generic. With the decoration gone, type, spacing, alignment, and
+the signature carry the page, so they have to be exact. Never hide a label, a state, or a
+control the visitor needs in order to look minimal. When a brief asks for something loud or
+dense, follow the brief.
+
 ## Read the brief
 
 **Mode** names what the visitor's success looks like on this surface. It sets how much
 expression the surface can carry.
 
 - **Persuade**: the visitor decides and acts. Landing, marketing, pricing, launch. Design is the
-  product. Bold strategies, an authored motion moment, real proof.
+  product. Strong type and composition, real proof, at most one authored motion moment.
+- **Shop**: the visitor finds, judges, and buys a product. Collection, product, search, and cart
+  pages. Photography leads and brings the color; the interface around it stays neutral. Price,
+  options, and the buy button never compete with countdowns, trust-icon rows, or stacked badges.
+  One badge per product card at most, and only when it changes the decision (sold out, on sale).
 - **Operate**: the visitor completes a task. App UI, dashboards, settings, editors, admin.
   Familiarity is a feature. Brand lives in precise details; motion is feedback, never
   choreography.
@@ -56,7 +93,7 @@ expression the surface can carry.
   leads; the interface recedes.
 
 Pick the mode from the surface, not the company. A dev tool's landing page is Persuade; its docs
-are Read; its app is Operate.
+are Read; its app is Operate. A store's home page is Persuade; its product page is Shop.
 
 **Scope** decides how much you may change.
 
@@ -72,8 +109,8 @@ are Read; its app is Operate.
 Read the existing code before touching anything: tokens, fonts, motion library, spacing scale,
 framework, an existing `DESIGN.md`. A missing design doc does not make a project greenfield; a
 coherent identity in code is the authority. State in one line what you will preserve and what
-you will introduce. Global stylesheets are append-only. Deletions of files or components need
-explicit approval.
+you will introduce. Change a style where it is defined; never stack an override on top of it, and
+remove the rules your change leaves dead. Deleting files or components needs explicit approval.
 
 A single component (a button, a card, a modal, one section) has no hero and no page shape. It
 inherits its surroundings, ships every state, and comes with a small demo page that renders
@@ -123,11 +160,11 @@ precise brief, keep them in your reasoning and build.
 
 - **Thesis**: the one idea this surface owns, and the category arrangement it refuses.
 - **World**: palette and component language specific enough to be recognizable with all copy
-  removed. Name the color strategy: Restrained (neutrals plus one accent; the default for
-  Operate and Read), Committed (one color owns 30 to 60 percent of the surface), Full palette
-  (three or four named roles), or Drenched (the surface is the color). Persuade and Experience
-  have permission for the bolder three; take it when the brief allows. Light or dark comes
-  from the use scene, never from the category.
+  removed. Name the color strategy: Restrained (neutrals plus one accent; the default
+  everywhere), Committed (one color owns 30 to 60 percent of the surface), Full palette (three
+  or four named roles), or Drenched (the surface is the color). The other three need a reason
+  from the brief or the brand, and belong on Persuade and Experience surfaces. Light or dark
+  comes from the use scene, never from the category.
 - **Type**: display and body faces chosen like objects from the subject's world, with a scale
   that jumps. See `references/type-and-color.md`, including the list of faces you reach for by
   reflex and may not use without a reason no other face could satisfy.
@@ -142,9 +179,9 @@ A compact direction card looks like this; keep it to five lines and no jargon:
 
 ```
 Direction — a field guide, not a dashboard
-World     — drenched moss green; ink and one chalk-white; matte paper texture bounded to the hero
+World     — cool white and near-black ink; one moss green, only on the selected station
 Type      — Gambetta display over Schibsted Grotesk; tabular Martian Mono for readings
-Signature — the live weather dial that turns as you scroll, drawn in SVG, drives the hero
+Signature — the live weather dial, drawn in SVG; it turns only when a new reading arrives
 First view — dial left at 60% width, headline and one action right; no nav bar, a side rail
 ```
 
@@ -175,8 +212,8 @@ four-column footer, you have the template no matter what colors you chose.
 - Nav and footer are part of the shape. The wordmark-left, five-links, button-right, hairline
   bar and the four-column link footer with a social row are the most recognized fingerprints
   on the web. Give the page's edges the same voice as its middle.
-- Match complexity to the vision. Maximalist directions need elaborate execution; minimal
-  directions need precision in spacing, type, and detail.
+- Match complexity to the vision. Minimal directions need precision in spacing, type, and
+  detail. A maximalist direction needs a brief that asks for it and elaborate execution.
 
 Page shapes worth knowing as vocabulary, not as a menu: document (prose with inline heads),
 poster (one giant statement, then a different page below), product tour (the interface at
@@ -188,7 +225,8 @@ content). Choose by content, then bend it.
 ## Build with full commitment
 
 Land the first build fully committed. The passes after exist to make the committed thing clear,
-never to dilute it. In unattended work the safe rendition is the known failure.
+never to dilute it. Commitment shows in the type, the composition, and the signature, not in the
+amount of decoration.
 
 - Commit every atom: nav, buttons, inputs, links, and empty states are built in the world's
   vocabulary. A stock component inside a committed world is a lapse.
@@ -215,27 +253,31 @@ direction.
 
 ## Motion
 
-You have permission to animate, and a duty to make it mean something. Modern surfaces feel
-made partly because their motion is authored: one orchestrated moment the page has earned, plus
-micro-interactions that confirm, orient, and reward without ever making the visitor wait.
+Still is the default. Add motion only for a job you can name in one sentence: confirm an action,
+show where something came from or went, keep continuity between two states, or show how the
+subject works. "It feels more premium" is not a job. Motion added to look fancy distracts from
+the content and reads as sloppy.
 
-- Write a motion thesis in one line before building: the focal moment (if any), what needs
-  continuity, what needs feedback, and the performance budget.
-- Persuade and Experience may carry voice in motion: an entrance choreographed once, a
-  signature interaction, scroll-driven reveals where the scroll relationship itself means
-  something. Operate and Read get fast feedback and continuity only; no load choreography.
-- Reach past transform and opacity when it stays smooth: blur, backdrop, clip-path, mask,
-  shadow, color, and variable-font axes are all material. View Transitions, `@starting-style`,
-  scroll timelines, and `@property` are native and cost zero bytes; prefer them to a library.
+- Before building, list each animation with its trigger and what the visitor learns from it. Cut
+  any entry missing either one. A page with hover and press feedback and nothing else is
+  finished.
+- Something has to cause it: a user action, a state change, new data arriving. Loops, drifting
+  backgrounds, and idle movement are only for progress, or for a brief that asks for them.
+- Persuade and Experience may carry one authored moment, when the subject has something worth
+  showing in motion. Operate, Shop, and Read get fast feedback and continuity only; no load
+  choreography.
+- When a job needs more than transform and opacity, blur, clip-path, mask, color, and
+  variable-font axes are available. View Transitions, `@starting-style`, scroll timelines, and
+  `@property` are native and cost zero bytes; prefer them to a library.
 - Defaults: ease-out for anything entering, under 300 ms for UI, exits about 20 percent faster
   than entrances, larger elements move slower, start entrances from scale 0.95 not 0, never
   animate a keyboard-initiated action, never animate a focus ring in.
-- Cut before adding. If removing an animation loses no information and no character, remove
-  it. The fade-up on every section, the lift on every card, the blob that drifts because
-  something had to move: these are what make a page read as generated.
+- Cut before adding. If the visitor would lose nothing without an animation, remove it. The
+  fade-up on every section, the lift on every card, the blob that drifts because something had
+  to move: these are what make a page read as generated.
 
-Recipes, timing tokens, and the modern toolkit are in `references/motion.md`. Load it whenever
-the surface has interaction or an authored moment, which is most surfaces.
+Recipes, timing tokens, and the modern toolkit are in `references/motion.md`. Load it before
+writing any transition or animation.
 
 ## Words
 
@@ -257,8 +299,8 @@ batch, confirm with at most one more round, and stop. Endless self-polishing cos
 money and finds less than a fresh review would.
 
 Before handing back, run the five questions from `references/audit.md` on your own work:
-guess-from-category, silhouette, memory, skeleton, and remove-one-accessory. Anything that
-fails gets a revision, not a caveat.
+guess-from-category, silhouette, memory, skeleton, and subtract. Anything that fails gets a
+revision, not a caveat.
 
 Report the direction in three to five lines (world, type, color logic, signature, what to
 replace with real material), then the code. No checklist narration, no announcing the floor.
@@ -269,8 +311,8 @@ replace with real material), then the code. No checklist narration, no announcin
   the system's own vocabulary. Reaching for more effects is the opposite of bold. Commit one
   decisive move completely, then quiet everything around it. No new colors, fonts, or
   primitives without asking.
-- **quieter**: reduce intensity with precision. Desaturate toward 70 to 85 percent, fewer
-  weights, more air, thinner rules, shorter travel. Hierarchy and point of view survive; quiet
+- **quieter**: remove first, then reduce. Fading noise only makes quieter noise. Once the extras
+  are gone: fewer hues and weights, more air, thinner rules, less motion. Hierarchy and point of view survive; quiet
   without intent collapses to generic.
 - **polish**: refinement, never concealed redesign. Triage in order: broken paths, missing
   states, hierarchy and responsive drift, visual and motion inconsistency, code cleanup. Fix the

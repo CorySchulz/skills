@@ -13,8 +13,9 @@ does not. The floor holds the mechanics and never picks the direction.
   then use it.
 - In Tailwind v4, tokens live in `@theme`; no arbitrary bracket values scattered across
   components. Reuse a project's existing token names rather than shadowing them.
-- An existing global stylesheet is append-only: keep its framework directives where they are,
-  add below, imports at the very top.
+- In an existing global stylesheet, edit the rule that owns the value instead of adding an
+  override below it, and remove what your change leaves dead. Imports stay at the very top and
+  framework directives stay where they are.
 
 ## Contrast and color
 
@@ -22,7 +23,15 @@ does not. The floor holds the mechanics and never picks the direction.
   computed pairs in every state and both themes.
 - Any rule that sets a dark or colored background also sets its text color.
 - Text on the accent uses the `accent-ink` role, never a hard-coded white.
-- State is never color alone; add an icon, text, or pattern.
+- State is never color alone, and never a wash of color. The status pill is neutral; only the
+  dot carries the hue:
+
+```html
+<span class="inline-flex items-center gap-2 rounded-full border border-rule px-2.5 py-0.5 text-sm text-ink">
+  <span class="size-2 rounded-full bg-success" aria-hidden="true"></span>
+  Active
+</span>
+```
 
 ## Type
 
@@ -51,12 +60,12 @@ carries opacity, cursor, and `aria-disabled`.
 - **Focus**: `:focus-visible` with a 2 to 3 px ring, 2 px offset, 3:1 against element and page,
   instant, on everything interactive. `outline: none` without a replacement is a defect.
 - **Inputs**: border width constant across all states; a reserved transparent outline slot so
-  focus never shifts layout; label above, helper below with reserved height, error replaces
-  helper; validate on blur then on change; `aria-invalid` and `aria-describedby`; input height
+  focus never shifts layout; label above, error below in reserved space, helper text only where
+  the label leaves a real question; validate on blur then on change; `aria-invalid` and `aria-describedby`; input height
   equals button height; a reserved right-edge slot for icon or spinner.
 - **Hit targets**: 44 by 44 CSS px minimum on touch, via padding or a pseudo-element overlay.
 - **Empty, loading, error**: designed, not defaulted. Skeletons over spinners when the layout
-  is known. Empty states name what is empty, why it matters, and the one next action.
+  is known. Empty states name what is empty and the one next action.
 - **Overlays**: `<dialog>` or the Popover API; `inert` behind modals; Escape closes;
   overlays escape `overflow: hidden` ancestors.
 - **Undo over confirm** for reversible actions; typed confirmation for irreversible ones.

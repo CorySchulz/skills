@@ -11,7 +11,7 @@ quote, code) and appears in at most two places on the page. Four families is slo
 single-family page is allowed only when the single face is the design: a genuinely monospace
 world, a poster in one display face, a product UI where one well-tuned sans does every job.
 
-Operate and Read surfaces are well served by workhorse UI faces and even system stacks; a
+Operate, Shop, and Read surfaces are well served by workhorse UI faces and even system stacks; a
 tool should disappear into its task. Persuade and Experience surfaces want faces with a point
 of view. Choose them like objects from the subject's world: what would this thing look like as
 a physical object; what did its world print, engrave, stamp, or letter before the web?
@@ -87,16 +87,20 @@ system stack and reads broken.
 
 Name the strategy before choosing values:
 
-- **Restrained**: tinted neutrals plus one accent. The default when the visitor came to
-  operate or read. The accent is a highlighter: active states, focus, links, the primary
-  action, one small mark. It covers a few percent of any viewport.
+- **Restrained**: tinted neutrals plus one accent. The default for every mode. The accent marks
+  what is selected or active, then focus and links, and the primary action when ink is not
+  enough. It covers a few percent of any viewport and is never decoration.
 - **Committed**: one saturated color owns 30 to 60 percent of the surface as fields that own
   whole regions, not accents scattered over a neutral ground.
 - **Full palette**: three or four named roles with real jobs, each consistent across the page.
 - **Drenched**: the surface is the color; ink and one contrast color do the rest.
 
-Persuade and Experience may take any of the four. Operate and Read default to Restrained and
-may earn Committed for one surface (a welcome screen, a report where one category leads).
+Persuade and Experience may take a bolder one when the brief or the brand gives a reason.
+Operate, Shop, and Read stay Restrained.
+
+Squint at the finished page. Outside photography and data, you should see neutrals and one hue. A
+second hue means something needs attention right now. In a chart, put the series the reader came
+for in the accent and keep the rest neutral, unless the categories must be told apart.
 
 Light or dark is never a default. Write one sentence of physical scene, who uses this, where,
 under what ambient light, and let it decide. Never switch the hue between modes; only lightness
@@ -110,13 +114,13 @@ materials, not the category.
 - **Paper** (base surface): light `oklch(95–98% 0.005–0.02 H)`, dark `oklch(12–18% 0.008–0.02 H)`.
 - **Ink** (primary text): light mode `oklch(15–22% 0.005–0.02 H)`, dark mode `oklch(92–96% 0.005–0.01 H)`.
 - **Neutrals**: five to nine steps between paper and ink, each carrying a trace of the anchor
-  hue (0.005 to 0.02 chroma). Zero-chroma grey is allowed only in a deliberately monochrome
+  hue (0.005 to 0.02 chroma). Text uses two of them: ink and one muted tone. Zero-chroma grey is allowed only in a deliberately monochrome
   instrument world.
 - **Accent**: meaningful chroma (0.12 to 0.22), and an `accent-ink` role guaranteed to read on
   it. Never hard-code white on the accent.
 - **Focus**: a color with at least 3:1 against both the element and the page.
-- **Semantic**: success, warning, error, info, each paired with an icon or text; never color
-  alone.
+- **Semantic**: success, warning, error, info, used at the size of a dot or an icon and always
+  beside a word. Never as the fill of a pill, row, card, or banner.
 - **Dark mode**: paper 12 to 18 percent, ink 92 to 96, accent minus 0.02 to 0.04 chroma and
   plus 5 to 10 percent lightness, elevation by lightness (about 3 percent per level), body
   weight down one step.
