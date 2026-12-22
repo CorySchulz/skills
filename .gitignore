@@ -138,12 +138,24 @@ dist
 .DS_store
 
 # Symlinked skills (managed outside this repo)
+/security-audit
 /shadcn
 
 # Skills installed and updated by their own tooling (npx constellation / puzzle)
 /constellation
+/impeccable
 /puzzle
+/rex
 /working
 
-# Claude Code synced skills cache (managed by Claude Code)
+# AWS skills (installed by the AWS CLI)
+/.aws-cli-skills.lock
+/amazon-bedrock
+/aws-*
+/launch-with-aws
+/ocr-document-processing-skill
+/signing-in-to-aws
+
+# Claude Code synced skills cache and trash (managed by Claude Code)
+/.trash
 /synced
