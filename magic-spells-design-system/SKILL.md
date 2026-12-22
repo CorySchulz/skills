@@ -1,7 +1,7 @@
 ---
 name: magic-spells-design-system
 description: >
-  Triggers on any design work in the "Magic Spells Starter Template" Figma file:
+  Triggers on any design work in the "Magic Spells Theme Design System" kit or the "Luna" theme Figma file:
   building or editing section boards, page templates, components, variables, or
   text styles through the figma-mcp-bridge; translating Luna (or other Magic
   Spells theme) sections into Figma; or auditing existing boards. Covers the
@@ -12,7 +12,13 @@ version: 1.0.0
 
 # Magic Spells Design System — Figma Skill
 
-How sections are designed in the "Magic Spells Starter Template" Figma file.
+How sections are designed for Magic Spells themes in Figma. Since 2026-10-31 this is two
+files: the **kit** "Magic Spells Theme Design System" (file `PrjtvNCpaRJQsdRePFbBVG`:
+foundations, elements, components, variables, published as a team library) and the
+**Luna** theme file (`ihUJu4fnQMgy9jOfQNylQq`: section boards and site pages, consuming the
+kit library; section masters are local to Luna). The bridge attaches to whichever file is
+open in Figma desktop; the official Figma MCP (`use_figma`) reaches either by file key. A
+new theme gets its own file the same way, built on the same kit.
 Assumes figma-mcp-bridge **v0.4.0+** (mode setters, node-level `boundVariables`
 readback, working text styles, file-first exports). On an older bridge, check
 `figma_server_info` and expect the workarounds this skill deliberately omits.
@@ -33,7 +39,8 @@ Three variable collections carry the modes:
 |---|---|---|
 | Spacing | `VariableCollectionId:6:2488` | mobile `6:0` / tablet `2145:0` / desktop `11:2` |
 | Font Sizes | `VariableCollectionId:2383:6437` | mobile `2383:0` / tablet `2383:4` / desktop `2383:5` |
-| Color Schemes | `VariableCollectionId:2065:905` | 4 schemes (not breakpoints) |
+| Color Schemes | `VariableCollectionId:2065:905` | Light / Dark / Accent / design system (not breakpoints) |
+| Greys | `VariableCollectionId:2783:17136` | one mode; Greys/light `2783:17137` … dark `2783:17141`, same in every scheme |
 
 Each section board holds three preview frames (375 / 768 / 1440), each pinned
 to an explicit variable mode via `figma_set_variable_mode`, each holding one
@@ -66,7 +73,10 @@ section re-renders. That is the whole point of the file.
    can swap schemes. Never hardcode a fill, stroke, or text color.
 7. **Don't repeat the section title inside the section panel.** The board
    header already names it.
-8. **Preview frames are always ordered Mobile → Tablet → Desktop**, left to
+8. **Luna never paginates with page numbers** — product and article grids end in a
+   centred outline "Show more" button (theme `load-content`). No grid/list view
+   toggles, and no hairline between a filter bar and the grid.
+9. **Preview frames are always ordered Mobile → Tablet → Desktop**, left to
    right. Name boards after the theme section file (`featured-collection`,
    not "Featured Products") so theme and design stay traceable.
 
@@ -143,12 +153,22 @@ State these plainly instead of working around them:
 
 ## 8. Reference — key IDs
 
-**Pages:** Sections `22:4` · Components `2156:637` · Templates `2065:846` ·
-Home `2080:710` · Collection `2080:748` · Product `2080:749` · FAQ `2080:751` ·
-Contact `2080:752`
+**Kit pages** (`PrjtvNCpaRJQsdRePFbBVG`): Cover `4:15204` · Foundations `0:1` · Elements
+`2822:1948` (Section Shell master `2826:6468`) · Components `2156:637` (Section starter
+board `2827:26295`). Nothing Luna-specific lives here any more.
 
-**Containers:** Content Sections H-Stack `2668:3326` · Global Sections
-H-Stack `2695:4215`
+**Luna pages** (`ihUJu4fnQMgy9jOfQNylQq`): section sub-pages Global `5:2`
+header/menu/footer/cart · Hero & banners `5:1522` · Products `8:751` · Collections `8:752` ·
+Content & media `8:753` · Forms & newsletter `8:754` · Blog & articles `8:755` · Account
+`8:756`; site pages Home `8:769` · Collection `8:765` · Product `8:774` · FAQ `8:767` ·
+Contact `8:766` (plus Account, Article, Blog, Cart, 404, Search, Password, gift card and legal
+pages). Page names are all "↳  Name", no indent. New boards go on the matching sub-page,
+laid out in a row with 200px gaps (no H-Stack any more). Site pages instance Luna's local
+section masters; everything else (Button, Text Field, cards, icons, variables) is the kit
+library. Instance IDs below are kit-file IDs; in Luna they are remote components.
+
+**Containers:** the Content / Global H-Stacks are gone (2026-10-27); boards sit
+directly on their sub-page.
 
 **Reusable components:** `Button` set `32:3` (solid primary `24:2475`, outline
 primary `32:8`, solid white `2270:2233`) · `Text Field` set `2395:2396` ·
@@ -182,8 +202,9 @@ Check whether these are fixed before designing around them:
   `Article Card` `2662:3136`. Sizing across the 22 boards needs redoing with
   proper fill/hug/`layoutGrow` — frozen literals remain where rejected width
   tokens were unbound.
-- **`Image Placeholder` `2657:2446`** ellipses have MIN/MIN constraints — fix
-  is SCALE/CENTER on the master, not per-instance wrappers.
+- **`Image Placeholder` `2657:2446`** — FIXED 2026-10-27: the figure is a
+  centred fixed 72×63 frame, so plain instances render at any well size; never
+  wrap or rescale it.
 - **`Section Header` `2671:3967`** — no boolean props to hide unused children,
   stray −0.017° rotation; usually faster to build a minimal overline + h2.
 - **`Inputs/*` tokens are pure white in schemes 1 and 3**; **`Option button/*`
