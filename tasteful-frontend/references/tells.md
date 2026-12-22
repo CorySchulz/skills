@@ -76,8 +76,10 @@ The most common failure in current output. The fix is almost always to delete, n
   space already separates (major). *Fix:* one device, space first.
 - **Several filled buttons in one view** (major). *Fix:* one primary; the rest are plain text or
   sit in a menu.
-- **Set dressing**: version strings, coordinates, "EST. 2024", corner crosshairs, dot grids,
-  pulsing "live" dots (major). *Fix:* cut it.
+- **Ornament**: text or elements that are only there to look designed, such as taglines, version
+  strings, coordinates, "EST. 2024", corner crosshairs, dot grids, stray lines and shapes,
+  pulsing "live" dots (major). *Fix:* cut it unless the visitor would misread the page or miss
+  something they need without it.
 - **Padding**: stat strips, tips, badges, and sections the brief never asked for (major). *Fix:*
   cut it and keep the space.
 - **Icons beside labels that are already clear** (minor). *Fix:* keep an icon only where it

@@ -19,7 +19,7 @@ report format when the user asks for an audit or critique of an existing surface
    matters, through hierarchy and the system's devices alone? If it only works once the words
    return, the boldness is in the font size, not the design.
 5. **Subtract.** Count what is on screen: hues outside photography and data, text tones, muted
-   lines, badges, icons, borders, things that move. Take each away in turn. If the visitor loses
+   lines, badges, icons, borders, ornaments, things that move. Take each away in turn. If the visitor loses
    nothing, leave it out. Delete; do not fade. Stop when the next removal would cost them
    something, then check that the signature element still reads louder than everything else.
 

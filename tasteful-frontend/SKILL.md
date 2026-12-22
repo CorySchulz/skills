@@ -48,6 +48,11 @@ icon on every row, a badge, a divider, something moving. Each one looks like car
 Together they bury the content. Start from the content and the controls, set them well, and add
 only what the visitor would miss.
 
+- **No ornamental text or elements.** Leave out anything that is only there to look designed:
+  eyebrows, taglines, captions, version strings, decorative icons, lines, shapes, patterns,
+  gradients, badges. Add one only when it is really necessary, meaning the visitor would misread
+  the page or miss something they need without it. The signature is the one exception, and it has
+  to show the subject.
 - **Cut text before you mute it.** No subtitle that restates the title, no helper line that
   narrates the interface, no metadata nobody acts on. If a line matters, set it in ink at a
   readable size. If it does not, delete it. Muted text is for what the reader needs second, not
@@ -234,7 +239,7 @@ amount of decoration.
   label it synthetic where a visitor could mistake it. Never invent commercial or factual
   claims: metrics, customer counts, logos, testimonials, prices, benchmarks. A number-shaped
   hole labeled "metric to confirm" is honest; a fabricated number is slop.
-- Author the assets. Reach for the highest tier you can ship: typography alone, then pure CSS
+- Author the assets the content needs, and no others. Reach for the highest tier you can ship: typography alone, then pure CSS
   art, then hand-built SVG, then a generated still with real art direction, then a library
   asset customized. Never a Lottie for what CSS can do. Never redraw browser or phone chrome
   around a screenshot; the visitor already has chrome. Never emoji as icons; one icon library
